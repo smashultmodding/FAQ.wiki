@@ -1,0 +1,1 @@
+If you want to know how to get started with modding Smash Ultimate, please take a look at the guides below.
